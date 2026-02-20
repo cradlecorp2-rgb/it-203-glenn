@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="css/java s/script.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</head>
+
+<body id="body3">
+
+
+    <div class="box">
+        
+
+    <!-- Registration Form -->
+    <div id="registerForm">
+        <a href="index.html">HomePage</a>
+        <h3>Register</h3>
+
+        <input type="text" id="fname" placeholder="First Name">
+        <input type="text" id="mname" placeholder="Middle Name">
+        <input type="text" id="lname" placeholder="Last Name">
+        <input type="email" id="regEmail" placeholder="Email">
+        <input type="password" id="regPassword" placeholder="Password">
+
+        <button id="registerBtn">Register</button>
+        <button class="switch-btn" id="showLogin">Go to Login</button>
+    </div>
+
+    <!-- Login Form -->
+    <div id="loginForm">
+        <h3>Login</h3>
+
+        <input type="email" id="loginEmail" placeholder="Email">
+        <input type="password" id="loginPassword" placeholder="Password">
+
+        <button id="loginBtn">Login</button>
+        <button class="switch-btn" id="showRegister">Go to Register</button>
+    </div>
+
+</div>
+
+<!-- Popup -->
+<div class="popup" id="popupBox">
+    <p id="popupText"></p>
+    <button id="closePopup">Close</button>
+</div>
+
+     
+
+</body>
+
+</html>
+
+<script src="js/script.js"></script>
